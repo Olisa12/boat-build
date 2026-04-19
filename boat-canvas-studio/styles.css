@@ -1,0 +1,125 @@
+:root {
+  --bg-top: #e3f3ff;
+  --bg-bottom: #9bc9ea;
+  --panel: rgba(255, 253, 248, 0.9);
+  --panel-border: rgba(64, 90, 122, 0.25);
+  --ink: #1f2d3d;
+  --muted: #526677;
+  --action: #2f7fbf;
+  --action-dark: #1f5f95;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255, 244, 188, 0.7), transparent 35%),
+    linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+}
+
+.layout {
+  min-height: 100vh;
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+}
+
+.panel {
+  border: 1px solid var(--panel-border);
+  border-radius: 20px;
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+  padding: 18px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.sub {
+  margin-top: 8px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.group {
+  margin-top: 14px;
+}
+
+.group > span {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+button {
+  border: 0;
+  background: var(--action);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--action-dark);
+}
+
+button.active {
+  box-shadow: 0 0 0 3px rgba(47, 127, 191, 0.25);
+}
+
+input[type="color"] {
+  width: 42px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+}
+
+.hint {
+  margin-top: 14px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.stage {
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(57, 95, 133, 0.35);
+  box-shadow: 0 18px 40px rgba(18, 41, 64, 0.22);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #dff2ff;
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stage {
+    min-height: 60vh;
+  }
+}

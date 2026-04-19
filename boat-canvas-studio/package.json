@@ -1,0 +1,9 @@
+{
+  "name": "boat-canvas-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive JS canvas for drawing a boat scene",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

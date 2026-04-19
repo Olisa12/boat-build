@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boat Canvas Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Boat Canvas Studio</h1>
+        <p class="sub">
+          Draw freely, then stamp a boat, water, sun, and white scale.
+        </p>
+
+        <div class="group">
+          <span>Tools</span>
+          <div class="row">
+            <button id="pen-btn" class="active" type="button">Pen</button>
+            <button id="erase-btn" type="button">Eraser</button>
+            <button id="stamp-boat-btn" type="button">Stamp Boat</button>
+            <button id="stamp-sun-btn" type="button">Stamp Sun</button>
+            <button id="stamp-scale-btn" type="button">
+              Stamp White Scale
+            </button>
+          </div>
+        </div>
+
+        <div class="group">
+          <span>Brush</span>
+          <div class="row">
+            <input
+              id="color-input"
+              type="color"
+              value="#8f5c2e"
+              aria-label="Brush color"
+            />
+            <input
+              id="size-input"
+              type="range"
+              min="1"
+              max="36"
+              value="4"
+              aria-label="Brush size"
+            />
+            <strong id="size-label">4px</strong>
+          </div>
+        </div>
+
+        <div class="group">
+          <span>Scene</span>
+          <div class="row">
+            <button id="scene-btn" type="button">Draw Full Scene</button>
+            <button id="water-btn" type="button">Add Water</button>
+            <button id="clear-btn" type="button">Clear</button>
+          </div>
+        </div>
+
+        <p class="hint">
+          Tip: click any stamp tool, then click on the canvas to place it.
+        </p>
+      </section>
+
+      <section class="stage">
+        <canvas
+          id="artboard"
+          width="1000"
+          height="620"
+          aria-label="Drawing canvas"
+        ></canvas>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
